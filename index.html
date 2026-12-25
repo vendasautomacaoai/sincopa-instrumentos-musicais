@@ -106,6 +106,27 @@
   .btn-harmonia:hover{background:#ffd94d;color:#3a2a00}
   .btn-harmonia svg{width:20px;height:20px;fill:currentColor}
 
+
+  /* ===== Banner Postaí Envios ===== */
+  .postai-banner{margin:18px 0 2px;position:relative;overflow:hidden;border-radius:20px;color:#fff;
+    background:linear-gradient(100deg,#083d2d 0%,#0b4f3a 55%,#14795a 100%);
+    padding:28px 32px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;
+    box-shadow:0 14px 32px rgba(8,61,45,.35)}
+  .postai-banner .box-icon{width:72px;height:72px;flex:none;border-radius:50%;background:rgba(255,255,255,.14);
+    border:2px solid rgba(255,255,255,.35);display:grid;place-items:center}
+  .postai-banner .box-icon svg{width:38px;height:38px;fill:none;stroke:#ffb35c;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .postai-banner .tag{display:inline-block;background:#d97a16;color:#fff;font-weight:800;font-size:12.5px;
+    letter-spacing:1px;padding:4px 13px;border-radius:999px;text-transform:uppercase;margin-bottom:8px}
+  .postai-banner h2{font-family:'Barlow Condensed',sans-serif;font-size:clamp(32px,4.6vw,46px);line-height:1;
+    margin:0 0 6px;text-transform:uppercase;letter-spacing:.5px}
+  .postai-banner p{margin:0;font-size:16.5px;color:#dff2e8;max-width:38em}
+  .postai-banner p b{color:#ffb35c}
+  .btn-postai{position:relative;z-index:1;display:inline-flex;align-items:center;gap:9px;background:#fff;
+    color:#083d2d;font-weight:800;font-size:17px;padding:15px 26px;border-radius:12px;min-height:54px;
+    white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.3);text-decoration:none}
+  .btn-postai:hover{background:#d97a16;color:#fff}
+  .btn-postai svg{width:20px;height:20px;fill:currentColor}
+
   /* ===== Categorias coloridas ===== */
   .cat-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:22px 0 4px}
   .cat-card{border:0;cursor:pointer;text-align:left;color:#fff;border-radius:16px;padding:20px 18px 16px;min-height:132px;
@@ -217,6 +238,10 @@
     .harmonia .note{width:60px;height:60px}
     .harmonia p{font-size:15.5px}
     .btn-harmonia{width:100%;justify-content:center}
+    .postai-banner{grid-template-columns:1fr;padding:24px 20px;gap:16px;text-align:center;justify-items:center}
+    .postai-banner .box-icon{width:60px;height:60px}
+    .postai-banner p{font-size:15.5px}
+    .btn-postai{width:100%;justify-content:center}
     .steps,.social{grid-template-columns:1fr}
     .grid{grid-template-columns:repeat(2,1fr);gap:11px}
     .product h3{font-size:15px}
@@ -388,6 +413,22 @@
     </div>
     <a class="btn-harmonia" href="https://vendasautomacaoai.github.io/musica-em-harmonia/" target="_blank" rel="noopener">
       Clique e estude grátis
+      <svg viewBox="0 0 24 24"><path d="M5 11h11.2l-4.6-4.6L13 5l7 7-7 7-1.4-1.4L16.2 13H5Z"/></svg>
+    </a>
+  </div>
+
+
+  <div class="postai-banner">
+    <div class="box-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M3 8.2 12 3l9 5.2v7.6L12 21l-9-5.2V8.2Z"/><path d="M3 8.2 12 13l9-4.8"/><path d="M12 13v8"/><path d="M7.5 5.6 16.5 10.4"/></svg>
+    </div>
+    <div>
+      <span class="tag">Para quem vende online</span>
+      <h2>Postaí Envios</h2>
+      <p>Vende pela internet? <b>Cote o frete de várias transportadoras num lugar só</b> e pague menos no envio das suas encomendas.</p>
+    </div>
+    <a class="btn-postai" href="https://postaienvios.com.br" target="_blank" rel="noopener">
+      Cotar meu frete
       <svg viewBox="0 0 24 24"><path d="M5 11h11.2l-4.6-4.6L13 5l7 7-7 7-1.4-1.4L16.2 13H5Z"/></svg>
     </a>
   </div>
